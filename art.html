@@ -61,8 +61,13 @@
             <img src="Images/seaMonsterFelt.jpg" id="SMF">
 
             <!--Stop-Motion-->
-            <video id="duel">
+            <video id="duel" loop>
                 <source src="videos/duel.mp4" type="video/mp4">
+            </video>
+
+            <!--2d Animation-->
+            <video id="ball" loop>
+                <source src="videos/Bouncing Ball.mp4" type="video/mp4">
             </video>
         </div>
 
@@ -140,6 +145,19 @@
                 <h3>Wizard Duel</h3>
                 <img src="Images/duel.png" alt="1 frame from a stop motion animation of wizards.">
                 <p>This is a stop-motion animation I made of 2 wizards dueling.</p>
+            </div>
+        </div>
+
+        <div class="center">
+            <h3>2d Animation</h3>
+        </div>
+        <hr>
+
+        <div class="lineUp">
+            <div class="card" onclick="openVideo('ball')">
+                <h3 style="color: black; padding-bottom: 5px;">Bouncing Ball</h3>
+                <img src="Images/ball.png" alt="1 frame from a 2d animation of a bouncing ball.">
+                <p>This is a 2d animation I made of a ball bouncing to start animating.</p>
             </div>
         </div>
 
