@@ -63,10 +63,11 @@ color: #fcba03;
 .navbar {
   overflow: hidden;
   background-color: #d3de43;
-  position: sticky;
+  position: fixed;
   top: 0;
   height: 50px;
   width: 100vw;
+  left: 0;
 }
 
 .navbar a {
@@ -77,4 +78,8 @@ color: #fcba03;
   padding: 14px 16px;
   text-decoration: none;
   padding-left: 100px;
+}
+
+#main {
+    margin-top: 60px;
 }
